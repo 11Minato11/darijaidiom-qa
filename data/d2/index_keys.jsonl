@@ -1,0 +1,284 @@
+{"key_id": "K0001", "entry_id": "BPM-001", "type": "exact", "text": "ما سدت عليه لا عطارين ولا قيسارية"}
+{"key_id": "K0002", "entry_id": "BPM-001", "type": "partial", "text": "ما سدت عليه"}
+{"key_id": "K0003", "entry_id": "BPM-002", "type": "exact", "text": "قديم وغشيم في حال حمار السانية"}
+{"key_id": "K0004", "entry_id": "BPM-002", "type": "partial", "text": "قديم وغشيم"}
+{"key_id": "K0005", "entry_id": "BPM-002", "type": "half", "text": "في حال حمار السانية"}
+{"key_id": "K0006", "entry_id": "BPM-003", "type": "exact", "text": "آش عند القرعة ماترعى غير خيوط راسها"}
+{"key_id": "K0007", "entry_id": "BPM-003", "type": "partial", "text": "آش عند القرعة ماترعى"}
+{"key_id": "K0008", "entry_id": "BPM-004", "type": "exact", "text": "في حال اللي سرق غطات السيد يبات يجري ويصبح في بابه"}
+{"key_id": "K0009", "entry_id": "BPM-004", "type": "partial", "text": "في حال اللي سرق غطات السيد يبات"}
+{"key_id": "K0010", "entry_id": "BPM-004", "type": "half", "text": "في حال اللي سرق غطات السيد"}
+{"key_id": "K0011", "entry_id": "BPM-004", "type": "half", "text": "يبات يجري ويصبح في بابه"}
+{"key_id": "K0012", "entry_id": "BPM-005", "type": "exact", "text": "إذا نجت القافلة من الزطاط ما كاين من ياديها"}
+{"key_id": "K0013", "entry_id": "BPM-005", "type": "partial", "text": "إذا نجت القافلة من الزطاط"}
+{"key_id": "K0014", "entry_id": "BPM-005", "type": "half", "text": "ما كاين من ياديها"}
+{"key_id": "K0015", "entry_id": "BPM-006", "type": "exact", "text": "مخاصمة الفلايكية من الصباح للعشية"}
+{"key_id": "K0016", "entry_id": "BPM-006", "type": "partial", "text": "مخاصمة الفلايكية"}
+{"key_id": "K0017", "entry_id": "BPM-006", "type": "half", "text": "من الصباح للعشية"}
+{"key_id": "K0018", "entry_id": "BPM-007", "type": "exact", "text": "لوكان الحمام يبيض لوكان بيض قبابه"}
+{"key_id": "K0019", "entry_id": "BPM-007", "type": "partial", "text": "لوكان الحمام يبيض"}
+{"key_id": "K0020", "entry_id": "BPM-007", "type": "half", "text": "لوكان بيض قبابه"}
+{"key_id": "K0021", "entry_id": "BPM-008", "type": "exact", "text": "اللي احب الصح يقصد القرويين"}
+{"key_id": "K0022", "entry_id": "BPM-008", "type": "partial", "text": "اللي احب الصح"}
+{"key_id": "K0023", "entry_id": "BPM-009", "type": "exact", "text": "لوكانت الصفيحة ترد العار لوكان ردته على الحمار"}
+{"key_id": "K0024", "entry_id": "BPM-009", "type": "partial", "text": "لوكانت الصفيحة ترد العار"}
+{"key_id": "K0025", "entry_id": "BPM-009", "type": "half", "text": "لوكان ردته على الحمار"}
+{"key_id": "K0026", "entry_id": "BPM-010", "type": "exact", "text": "عرس بلا نقاقف عاتق بلا سوالف"}
+{"key_id": "K0027", "entry_id": "BPM-010", "type": "partial", "text": "عرس بلا نقاقف عاتق"}
+{"key_id": "K0028", "entry_id": "BPM-010", "type": "half", "text": "عرس بلا نقاقف"}
+{"key_id": "K0029", "entry_id": "BPM-010", "type": "half", "text": "عاتق بلا سوالف"}
+{"key_id": "K0030", "entry_id": "BPM-011", "type": "exact", "text": "إذا عاندوك بالشعور عاندهم بالخيوط"}
+{"key_id": "K0031", "entry_id": "BPM-011", "type": "partial", "text": "إذا عاندوك بالشعور"}
+{"key_id": "K0032", "entry_id": "BPM-011", "type": "half", "text": "عاندهم بالخيوط"}
+{"key_id": "K0033", "entry_id": "BPM-012", "type": "exact", "text": "ظهر لي الفتوح نقري ونحفظ اللوح"}
+{"key_id": "K0034", "entry_id": "BPM-012", "type": "partial", "text": "ظهر لي الفتوح نقري"}
+{"key_id": "K0035", "entry_id": "BPM-012", "type": "half", "text": "ظهر لي الفتوح"}
+{"key_id": "K0036", "entry_id": "BPM-012", "type": "half", "text": "نقري ونحفظ اللوح"}
+{"key_id": "K0037", "entry_id": "BPM-013", "type": "exact", "text": "العاتق في الدار عار"}
+{"key_id": "K0038", "entry_id": "BPM-013", "type": "partial", "text": "العاتق في الدار"}
+{"key_id": "K0039", "entry_id": "BPM-014", "type": "exact", "text": "إذا خفات عليك العاتق في الدار شف اخاها في المحضار"}
+{"key_id": "K0040", "entry_id": "BPM-014", "type": "partial", "text": "إذا خفات عليك العاتق في الدار"}
+{"key_id": "K0041", "entry_id": "BPM-014", "type": "half", "text": "شف اخاها في المحضار"}
+{"key_id": "K0042", "entry_id": "BPM-015", "type": "exact", "text": "دار البنات خالية"}
+{"key_id": "K0043", "entry_id": "BPM-015", "type": "partial", "text": "دار البنات"}
+{"key_id": "K0044", "entry_id": "BPM-016", "type": "exact", "text": "الحاجبة هي اللي ماتشوف من الحلقة الليقة"}
+{"key_id": "K0045", "entry_id": "BPM-016", "type": "partial", "text": "الحاجبة هي اللي ماتشوف"}
+{"key_id": "K0046", "entry_id": "BPM-017", "type": "exact", "text": "آلفقيه قل للقايد يدير الشهادة في باله"}
+{"key_id": "K0047", "entry_id": "BPM-017", "type": "partial", "text": "آلفقيه قل للقايد يدير"}
+{"key_id": "K0048", "entry_id": "BPM-018", "type": "exact", "text": "زين فاس في ماها وهواها وفي تلحيفة نساها"}
+{"key_id": "K0049", "entry_id": "BPM-018", "type": "partial", "text": "زين فاس في ماها وهواها"}
+{"key_id": "K0050", "entry_id": "BPM-018", "type": "half", "text": "وفي تلحيفة نساها"}
+{"key_id": "K0051", "entry_id": "BPM-019", "type": "exact", "text": "الدار الكبيرة هي مولاة الخصة في الوسط"}
+{"key_id": "K0052", "entry_id": "BPM-019", "type": "partial", "text": "الدار الكبيرة هي مولاة"}
+{"key_id": "K0053", "entry_id": "BPM-020", "type": "exact", "text": "رد الله على سوق الغزل اصبح بالدفة والقفل"}
+{"key_id": "K0054", "entry_id": "BPM-020", "type": "partial", "text": "رد الله على سوق الغزل"}
+{"key_id": "K0055", "entry_id": "BPM-021", "type": "exact", "text": "إذا غلى الزرع رجل امي يكيله"}
+{"key_id": "K0056", "entry_id": "BPM-021", "type": "partial", "text": "إذا غلى الزرع رجل"}
+{"key_id": "K0057", "entry_id": "BPM-021", "type": "half", "text": "إذا غلى الزرع"}
+{"key_id": "K0058", "entry_id": "BPM-021", "type": "half", "text": "رجل امي يكيله"}
+{"key_id": "K0059", "entry_id": "BPM-022", "type": "exact", "text": "بالحفا والرفا في حال عبيد الشرفا"}
+{"key_id": "K0060", "entry_id": "BPM-022", "type": "partial", "text": "بالحفا والرفا"}
+{"key_id": "K0061", "entry_id": "BPM-022", "type": "half", "text": "في حال عبيد الشرفا"}
+{"key_id": "K0062", "entry_id": "BPM-023", "type": "exact", "text": "اللي ماعنده شيخ الشيطان شيخه"}
+{"key_id": "K0063", "entry_id": "BPM-023", "type": "partial", "text": "اللي ماعنده شيخ"}
+{"key_id": "K0064", "entry_id": "BPM-023", "type": "half", "text": "الشيطان شيخه"}
+{"key_id": "K0065", "entry_id": "BPM-024", "type": "exact", "text": "آش تفيد التباخر والدا مذاخر"}
+{"key_id": "K0066", "entry_id": "BPM-024", "type": "partial", "text": "آش تفيد التباخر"}
+{"key_id": "K0067", "entry_id": "BPM-024", "type": "half", "text": "والدا مذاخر"}
+{"key_id": "K0068", "entry_id": "BPM-025", "type": "exact", "text": "الموحولة والغايب في احكام الله"}
+{"key_id": "K0069", "entry_id": "BPM-025", "type": "partial", "text": "الموحولة والغايب"}
+{"key_id": "K0070", "entry_id": "BPM-025", "type": "half", "text": "في احكام الله"}
+{"key_id": "K0071", "entry_id": "BPM-026", "type": "exact", "text": "ادهن السير يسير"}
+{"key_id": "K0072", "entry_id": "BPM-026", "type": "partial", "text": "ادهن السير"}
+{"key_id": "K0073", "entry_id": "BPM-026", "type": "half", "text": "يسير"}
+{"key_id": "K0074", "entry_id": "BPM-027", "type": "exact", "text": "رخيص الفار بتهريس الخابية"}
+{"key_id": "K0075", "entry_id": "BPM-027", "type": "partial", "text": "رخيص الفار"}
+{"key_id": "K0076", "entry_id": "BPM-028", "type": "exact", "text": "فلوس اللبن كيديهم زعطوط"}
+{"key_id": "K0077", "entry_id": "BPM-028", "type": "partial", "text": "فلوس اللبن"}
+{"key_id": "K0078", "entry_id": "BPM-029", "type": "exact", "text": "بين الخلطة والزحام جابو القاضي يتختن"}
+{"key_id": "K0079", "entry_id": "BPM-029", "type": "partial", "text": "بين الخلطة والزحام جابو"}
+{"key_id": "K0080", "entry_id": "BPM-029", "type": "half", "text": "بين الخلطة والزحام"}
+{"key_id": "K0081", "entry_id": "BPM-029", "type": "half", "text": "جابو القاضي يتختن"}
+{"key_id": "K0082", "entry_id": "BPM-030", "type": "exact", "text": "اللي جاب امراته للجماعة كيطلقها"}
+{"key_id": "K0083", "entry_id": "BPM-030", "type": "partial", "text": "اللي جاب امراته"}
+{"key_id": "K0084", "entry_id": "BPM-030", "type": "half", "text": "اللي جاب امراته للجماعة"}
+{"key_id": "K0085", "entry_id": "BPM-030", "type": "half", "text": "كيطلقها"}
+{"key_id": "K0086", "entry_id": "BPM-031", "type": "exact", "text": "زوجوني ولا نسلم"}
+{"key_id": "K0087", "entry_id": "BPM-031", "type": "partial", "text": "زوجوني ولا"}
+{"key_id": "K0088", "entry_id": "BPM-032", "type": "exact", "text": "آخر السوق شي بيع وشي عطية"}
+{"key_id": "K0089", "entry_id": "BPM-032", "type": "partial", "text": "آخر السوق شي بيع"}
+{"key_id": "K0090", "entry_id": "BPM-032", "type": "half", "text": "آخر السوق"}
+{"key_id": "K0091", "entry_id": "BPM-032", "type": "half", "text": "شي بيع وشي عطية"}
+{"key_id": "K0092", "entry_id": "BPM-033", "type": "exact", "text": "إذا شفت موكة خطابة اعرف بلارج عريس"}
+{"key_id": "K0093", "entry_id": "BPM-033", "type": "partial", "text": "إذا شفت موكة خطابة"}
+{"key_id": "K0094", "entry_id": "BPM-033", "type": "half", "text": "اعرف بلارج عريس"}
+{"key_id": "K0095", "entry_id": "BPM-034", "type": "exact", "text": "إذا حزق الإيمام الصف يطلق كل شي"}
+{"key_id": "K0096", "entry_id": "BPM-034", "type": "partial", "text": "إذا حزق الإيمام الصف"}
+{"key_id": "K0097", "entry_id": "BPM-034", "type": "half", "text": "إذا حزق الإيمام"}
+{"key_id": "K0098", "entry_id": "BPM-034", "type": "half", "text": "الصف يطلق كل شي"}
+{"key_id": "K0099", "entry_id": "BPM-035", "type": "exact", "text": "إذا تسبب في الشواشي كتنخلاق الناس بلا ريوس"}
+{"key_id": "K0100", "entry_id": "BPM-035", "type": "partial", "text": "إذا تسبب في الشواشي كتنخلاق"}
+{"key_id": "K0101", "entry_id": "BPM-035", "type": "half", "text": "إذا تسبب في الشواشي"}
+{"key_id": "K0102", "entry_id": "BPM-035", "type": "half", "text": "كتنخلاق الناس بلا ريوس"}
+{"key_id": "K0103", "entry_id": "BPM-036", "type": "exact", "text": "جنان اليهودي الماكلة فيه واللعنة في مولاه"}
+{"key_id": "K0104", "entry_id": "BPM-036", "type": "partial", "text": "جنان اليهودي الماكلة فيه"}
+{"key_id": "K0105", "entry_id": "BPM-036", "type": "half", "text": "جنان اليهودي"}
+{"key_id": "K0106", "entry_id": "BPM-036", "type": "half", "text": "الماكلة فيه واللعنة في مولاه"}
+{"key_id": "K0107", "entry_id": "BPM-037", "type": "exact", "text": "التفكير الغامل حاملين الحزاق في البرامل"}
+{"key_id": "K0108", "entry_id": "BPM-037", "type": "partial", "text": "التفكير الغامل حاملين الحزاق"}
+{"key_id": "K0109", "entry_id": "BPM-037", "type": "half", "text": "التفكير الغامل"}
+{"key_id": "K0110", "entry_id": "BPM-037", "type": "half", "text": "حاملين الحزاق في البرامل"}
+{"key_id": "K0111", "entry_id": "BPM-038", "type": "exact", "text": "سيدي حرامية للا اكثر منه سيدي حسب قديدة للا اقطع منه"}
+{"key_id": "K0112", "entry_id": "BPM-038", "type": "partial", "text": "سيدي حرامية للا اكثر منه سيدي حسب"}
+{"key_id": "K0113", "entry_id": "BPM-038", "type": "half", "text": "سيدي حرامية"}
+{"key_id": "K0114", "entry_id": "BPM-038", "type": "half", "text": "للا اكثر منه"}
+{"key_id": "K0115", "entry_id": "BPM-038", "type": "half", "text": "سيدي حسب قديدة"}
+{"key_id": "K0116", "entry_id": "BPM-038", "type": "half", "text": "للا اقطع منه"}
+{"key_id": "K0117", "entry_id": "BPM-039", "type": "exact", "text": "اليتيم بكاني وخى شيباني"}
+{"key_id": "K0118", "entry_id": "BPM-039", "type": "partial", "text": "اليتيم بكاني"}
+{"key_id": "K0119", "entry_id": "BPM-039", "type": "half", "text": "وخى شيباني"}
+{"key_id": "K0120", "entry_id": "BPM-040", "type": "exact", "text": "خصها شوي ديال سر واجي"}
+{"key_id": "K0121", "entry_id": "BPM-040", "type": "partial", "text": "خصها شوي ديال"}
+{"key_id": "K0122", "entry_id": "BPM-041", "type": "exact", "text": "السكرة بالرضومة ولا جميل الكاس"}
+{"key_id": "K0123", "entry_id": "BPM-041", "type": "partial", "text": "السكرة بالرضومة"}
+{"key_id": "K0124", "entry_id": "BPM-041", "type": "half", "text": "ولا جميل الكاس"}
+{"key_id": "K0125", "entry_id": "BPM-042", "type": "exact", "text": "اللي اعطى راسه للحجامة يديرله قرن والقطاية"}
+{"key_id": "K0126", "entry_id": "BPM-042", "type": "partial", "text": "اللي اعطى راسه للحجامة"}
+{"key_id": "K0127", "entry_id": "BPM-042", "type": "half", "text": "يديرله قرن والقطاية"}
+{"key_id": "K0128", "entry_id": "BPM-043", "type": "exact", "text": "سمينة ورخيصة في حال عشات الطلبة"}
+{"key_id": "K0129", "entry_id": "BPM-043", "type": "partial", "text": "سمينة ورخيصة"}
+{"key_id": "K0130", "entry_id": "BPM-043", "type": "half", "text": "في حال عشات الطلبة"}
+{"key_id": "K0131", "entry_id": "BPM-044", "type": "exact", "text": "سيحت ام العريس بالخفة دخلت براني"}
+{"key_id": "K0132", "entry_id": "BPM-044", "type": "partial", "text": "سيحت ام العريس بالخفة"}
+{"key_id": "K0133", "entry_id": "BPM-044", "type": "half", "text": "سيحت ام العريس"}
+{"key_id": "K0134", "entry_id": "BPM-044", "type": "half", "text": "بالخفة دخلت براني"}
+{"key_id": "K0135", "entry_id": "BPM-045", "type": "exact", "text": "شوار بنت القايد كله مخايد"}
+{"key_id": "K0136", "entry_id": "BPM-045", "type": "partial", "text": "شوار بنت القايد"}
+{"key_id": "K0137", "entry_id": "BPM-045", "type": "half", "text": "كله مخايد"}
+{"key_id": "K0138", "entry_id": "BPM-046", "type": "exact", "text": "عندك شي دميعات زايدين كركبهم لنا"}
+{"key_id": "K0139", "entry_id": "BPM-046", "type": "partial", "text": "عندك شي دميعات زايدين"}
+{"key_id": "K0140", "entry_id": "BPM-046", "type": "half", "text": "كركبهم لنا"}
+{"key_id": "K0141", "entry_id": "BPM-047", "type": "exact", "text": "عام الغلا يفوت يا مطلقين عيالهم"}
+{"key_id": "K0142", "entry_id": "BPM-047", "type": "partial", "text": "عام الغلا يفوت"}
+{"key_id": "K0143", "entry_id": "BPM-047", "type": "half", "text": "يا مطلقين عيالهم"}
+{"key_id": "K0144", "entry_id": "BPM-048", "type": "exact", "text": "ما عمل الضيق في الكوري غير حمار اليهودي"}
+{"key_id": "K0145", "entry_id": "BPM-048", "type": "partial", "text": "ما عمل الضيق في الكوري"}
+{"key_id": "K0146", "entry_id": "BPM-048", "type": "half", "text": "غير حمار اليهودي"}
+{"key_id": "K0147", "entry_id": "BPM-049", "type": "exact", "text": "ما اعتاني به راس يعطيه قدرة"}
+{"key_id": "K0148", "entry_id": "BPM-049", "type": "partial", "text": "ما اعتاني به راس"}
+{"key_id": "K0149", "entry_id": "BPM-049", "type": "half", "text": "يعطيه قدرة"}
+{"key_id": "K0150", "entry_id": "BPM-050", "type": "exact", "text": "غضبان وينش على عشاه"}
+{"key_id": "K0151", "entry_id": "BPM-050", "type": "partial", "text": "غضبان وينش"}
+{"key_id": "K0152", "entry_id": "BPM-051", "type": "exact", "text": "في اينما كانت شي كرفة كتهدى للشرفا"}
+{"key_id": "K0153", "entry_id": "BPM-051", "type": "partial", "text": "في اينما كانت شي"}
+{"key_id": "K0154", "entry_id": "BPM-051", "type": "half", "text": "في اينما كانت شي كرفة"}
+{"key_id": "K0155", "entry_id": "BPM-051", "type": "half", "text": "كتهدى للشرفا"}
+{"key_id": "K0156", "entry_id": "BPM-052", "type": "exact", "text": "الكلام بلا زوايد بيت بلا وسايد"}
+{"key_id": "K0157", "entry_id": "BPM-052", "type": "partial", "text": "الكلام بلا زوايد بيت"}
+{"key_id": "K0158", "entry_id": "BPM-052", "type": "half", "text": "الكلام بلا زوايد"}
+{"key_id": "K0159", "entry_id": "BPM-052", "type": "half", "text": "بيت بلا وسايد"}
+{"key_id": "K0160", "entry_id": "BPM-053", "type": "exact", "text": "اللي ما شطح ما غنى كيف كيف الطنة"}
+{"key_id": "K0161", "entry_id": "BPM-053", "type": "partial", "text": "اللي ما شطح ما غنى"}
+{"key_id": "K0162", "entry_id": "BPM-053", "type": "half", "text": "كيف كيف الطنة"}
+{"key_id": "K0163", "entry_id": "BPM-054", "type": "exact", "text": "سعداتك آمولاي القط لا ترتيب لا ضريبة"}
+{"key_id": "K0164", "entry_id": "BPM-054", "type": "partial", "text": "سعداتك آمولاي القط"}
+{"key_id": "K0165", "entry_id": "BPM-054", "type": "half", "text": "لا ترتيب لا ضريبة"}
+{"key_id": "K0166", "entry_id": "BPM-055", "type": "exact", "text": "الليل قصير وكيمشي لنا غير في الغضبات"}
+{"key_id": "K0167", "entry_id": "BPM-055", "type": "partial", "text": "الليل قصير وكيمشي لنا"}
+{"key_id": "K0168", "entry_id": "BPM-055", "type": "half", "text": "الليل قصير"}
+{"key_id": "K0169", "entry_id": "BPM-055", "type": "half", "text": "وكيمشي لنا غير في الغضبات"}
+{"key_id": "K0170", "entry_id": "BPM-056", "type": "exact", "text": "اللي طيبته العمشا ياكله رجلها"}
+{"key_id": "K0171", "entry_id": "BPM-056", "type": "partial", "text": "اللي طيبته العمشا"}
+{"key_id": "K0172", "entry_id": "BPM-056", "type": "half", "text": "ياكله رجلها"}
+{"key_id": "K0173", "entry_id": "BPM-057", "type": "exact", "text": "الترمة اللي ما مسانسة بصروال كيعمل لها الضيقة"}
+{"key_id": "K0174", "entry_id": "BPM-057", "type": "partial", "text": "الترمة اللي ما مسانسة بصروال"}
+{"key_id": "K0175", "entry_id": "BPM-057", "type": "half", "text": "كيعمل لها الضيقة"}
+{"key_id": "K0176", "entry_id": "BPM-058", "type": "exact", "text": "الله يجيب اللي يعطينا بنته ونكون زوينة ويخدم علينا"}
+{"key_id": "K0177", "entry_id": "BPM-058", "type": "partial", "text": "الله يجيب اللي يعطينا بنته"}
+{"key_id": "K0178", "entry_id": "BPM-058", "type": "half", "text": "ونكون زوينة ويخدم علينا"}
+{"key_id": "K0179", "entry_id": "BPM-059", "type": "exact", "text": "في حال اللي كيحسن لاولاد اليهود لا أجر لا منفعة"}
+{"key_id": "K0180", "entry_id": "BPM-059", "type": "partial", "text": "في حال اللي كيحسن لاولاد اليهود"}
+{"key_id": "K0181", "entry_id": "BPM-059", "type": "half", "text": "لا أجر لا منفعة"}
+{"key_id": "K0182", "entry_id": "BPM-060", "type": "exact", "text": "هذا رقادي ولا طلق امي"}
+{"key_id": "K0183", "entry_id": "BPM-060", "type": "partial", "text": "هذا رقادي"}
+{"key_id": "K0184", "entry_id": "BPM-060", "type": "half", "text": "ولا طلق امي"}
+{"key_id": "K0185", "entry_id": "BPM-061", "type": "exact", "text": "الخط الاعوج من الثور الكبير"}
+{"key_id": "K0186", "entry_id": "BPM-061", "type": "partial", "text": "الخط الاعوج"}
+{"key_id": "K0187", "entry_id": "BPM-061", "type": "half", "text": "من الثور الكبير"}
+{"key_id": "K0188", "entry_id": "BPM-062", "type": "exact", "text": "إذا جعت كل الرمان وإذا شبعت كل الرمان"}
+{"key_id": "K0189", "entry_id": "BPM-062", "type": "partial", "text": "إذا جعت كل الرمان"}
+{"key_id": "K0190", "entry_id": "BPM-062", "type": "half", "text": "وإذا شبعت كل الرمان"}
+{"key_id": "K0191", "entry_id": "BPM-063", "type": "exact", "text": "إذا حمرت العشية سرج عودك في السروية"}
+{"key_id": "K0192", "entry_id": "BPM-063", "type": "partial", "text": "إذا حمرت العشية سرج"}
+{"key_id": "K0193", "entry_id": "BPM-063", "type": "half", "text": "إذا حمرت العشية"}
+{"key_id": "K0194", "entry_id": "BPM-063", "type": "half", "text": "سرج عودك في السروية"}
+{"key_id": "K0195", "entry_id": "BPM-064", "type": "exact", "text": "في حال نعجة الراعي الراعية في الناس"}
+{"key_id": "K0196", "entry_id": "BPM-064", "type": "partial", "text": "في حال نعجة الراعي"}
+{"key_id": "K0197", "entry_id": "BPM-064", "type": "half", "text": "الراعية في الناس"}
+{"key_id": "K0198", "entry_id": "BPM-065", "type": "exact", "text": "حيد الرا واخرج برا"}
+{"key_id": "K0199", "entry_id": "BPM-065", "type": "partial", "text": "حيد الرا"}
+{"key_id": "K0200", "entry_id": "BPM-065", "type": "half", "text": "واخرج برا"}
+{"key_id": "K0201", "entry_id": "BPM-066", "type": "exact", "text": "حاروا العجول غير في طلابين اللبن"}
+{"key_id": "K0202", "entry_id": "BPM-066", "type": "partial", "text": "حاروا العجول"}
+{"key_id": "K0203", "entry_id": "BPM-067", "type": "exact", "text": "الحرث حرب والبحيرة حيرة والجنان جنون والغنى زيتون"}
+{"key_id": "K0204", "entry_id": "BPM-067", "type": "partial", "text": "الحرث حرب والبحيرة حيرة والجنان"}
+{"key_id": "K0205", "entry_id": "BPM-067", "type": "half", "text": "الحرث حرب"}
+{"key_id": "K0206", "entry_id": "BPM-067", "type": "half", "text": "والبحيرة حيرة"}
+{"key_id": "K0207", "entry_id": "BPM-067", "type": "half", "text": "والجنان جنون"}
+{"key_id": "K0208", "entry_id": "BPM-067", "type": "half", "text": "والغنى زيتون"}
+{"key_id": "K0209", "entry_id": "BPM-068", "type": "exact", "text": "دارها الخونيز التبوريد والدهزات افرحوا يا العزبات"}
+{"key_id": "K0210", "entry_id": "BPM-068", "type": "partial", "text": "دارها الخونيز التبوريد والدهزات"}
+{"key_id": "K0211", "entry_id": "BPM-068", "type": "half", "text": "افرحوا يا العزبات"}
+{"key_id": "K0212", "entry_id": "BPM-069", "type": "exact", "text": "كيخوفوا البحاير ويبقاوا المعاير"}
+{"key_id": "K0213", "entry_id": "BPM-069", "type": "partial", "text": "كيخوفوا البحاير"}
+{"key_id": "K0214", "entry_id": "BPM-069", "type": "half", "text": "ويبقاوا المعاير"}
+{"key_id": "K0215", "entry_id": "BPM-070", "type": "exact", "text": "خماس النفخة يربط فرده"}
+{"key_id": "K0216", "entry_id": "BPM-070", "type": "partial", "text": "خماس النفخة"}
+{"key_id": "K0217", "entry_id": "BPM-070", "type": "half", "text": "يربط فرده"}
+{"key_id": "K0218", "entry_id": "BPM-071", "type": "exact", "text": "بع العرض واشر الارض"}
+{"key_id": "K0219", "entry_id": "BPM-071", "type": "partial", "text": "بع العرض"}
+{"key_id": "K0220", "entry_id": "BPM-071", "type": "half", "text": "واشر الارض"}
+{"key_id": "K0221", "entry_id": "BPM-072", "type": "exact", "text": "مخاصمة الخماسة من سعد مول الشي"}
+{"key_id": "K0222", "entry_id": "BPM-072", "type": "partial", "text": "مخاصمة الخماسة من سعد"}
+{"key_id": "K0223", "entry_id": "BPM-072", "type": "half", "text": "مخاصمة الخماسة"}
+{"key_id": "K0224", "entry_id": "BPM-072", "type": "half", "text": "من سعد مول الشي"}
+{"key_id": "K0225", "entry_id": "BPM-073", "type": "exact", "text": "خاوي بن خاوي من يشري ويداوي"}
+{"key_id": "K0226", "entry_id": "BPM-073", "type": "partial", "text": "خاوي بن خاوي"}
+{"key_id": "K0227", "entry_id": "BPM-073", "type": "half", "text": "من يشري ويداوي"}
+{"key_id": "K0228", "entry_id": "BPM-074", "type": "exact", "text": "ازبرني قبل الليالي أو خلي لي ديالي"}
+{"key_id": "K0229", "entry_id": "BPM-074", "type": "partial", "text": "ازبرني قبل الليالي"}
+{"key_id": "K0230", "entry_id": "BPM-074", "type": "half", "text": "أو خلي لي ديالي"}
+{"key_id": "K0231", "entry_id": "BPM-075", "type": "exact", "text": "الشرط في الفدان ولا الخصومة في النوادر"}
+{"key_id": "K0232", "entry_id": "BPM-075", "type": "partial", "text": "الشرط في الفدان"}
+{"key_id": "K0233", "entry_id": "BPM-075", "type": "half", "text": "ولا الخصومة في النوادر"}
+{"key_id": "K0234", "entry_id": "BPM-076", "type": "exact", "text": "صاحبك العزيز لا تجاوره بمعيز"}
+{"key_id": "K0235", "entry_id": "BPM-076", "type": "partial", "text": "صاحبك العزيز"}
+{"key_id": "K0236", "entry_id": "BPM-076", "type": "half", "text": "لا تجاوره بمعيز"}
+{"key_id": "K0237", "entry_id": "BPM-077", "type": "exact", "text": "اللي ربحناه في البكري نربحوه في المازوزي"}
+{"key_id": "K0238", "entry_id": "BPM-077", "type": "partial", "text": "اللي ربحناه في البكري"}
+{"key_id": "K0239", "entry_id": "BPM-077", "type": "half", "text": "نربحوه في المازوزي"}
+{"key_id": "K0240", "entry_id": "BPM-078", "type": "exact", "text": "عام الخير والسلطان الصغير"}
+{"key_id": "K0241", "entry_id": "BPM-078", "type": "partial", "text": "عام الخير"}
+{"key_id": "K0242", "entry_id": "BPM-078", "type": "half", "text": "والسلطان الصغير"}
+{"key_id": "K0243", "entry_id": "BPM-079", "type": "exact", "text": "عين مول الشي كتسمن"}
+{"key_id": "K0244", "entry_id": "BPM-079", "type": "partial", "text": "عين مول"}
+{"key_id": "K0245", "entry_id": "BPM-079", "type": "half", "text": "عين مول الشي"}
+{"key_id": "K0246", "entry_id": "BPM-079", "type": "half", "text": "كتسمن"}
+{"key_id": "K0247", "entry_id": "BPM-080", "type": "exact", "text": "العنقود الكبير من الدالية المخدومة"}
+{"key_id": "K0248", "entry_id": "BPM-080", "type": "partial", "text": "العنقود الكبير"}
+{"key_id": "K0249", "entry_id": "BPM-080", "type": "half", "text": "من الدالية المخدومة"}
+{"key_id": "K0250", "entry_id": "BPM-081", "type": "exact", "text": "كنعاونو المخاضة بهزان الراس"}
+{"key_id": "K0251", "entry_id": "BPM-081", "type": "partial", "text": "كنعاونو المخاضة"}
+{"key_id": "K0252", "entry_id": "BPM-081", "type": "half", "text": "بهزان الراس"}
+{"key_id": "K0253", "entry_id": "BPM-082", "type": "exact", "text": "العلف فايت ماشي بايت"}
+{"key_id": "K0254", "entry_id": "BPM-082", "type": "partial", "text": "العلف فايت"}
+{"key_id": "K0255", "entry_id": "BPM-082", "type": "half", "text": "ماشي بايت"}
+{"key_id": "K0256", "entry_id": "BPM-083", "type": "exact", "text": "غنمي يالموكلني مع المجدام"}
+{"key_id": "K0257", "entry_id": "BPM-083", "type": "partial", "text": "غنمي يالموكلني"}
+{"key_id": "K0258", "entry_id": "BPM-083", "type": "half", "text": "غنمي"}
+{"key_id": "K0259", "entry_id": "BPM-083", "type": "half", "text": "يالموكلني مع المجدام"}
+{"key_id": "K0260", "entry_id": "BPM-084", "type": "exact", "text": "كساب الارواح ما يكون نواح"}
+{"key_id": "K0261", "entry_id": "BPM-084", "type": "partial", "text": "كساب الارواح"}
+{"key_id": "K0262", "entry_id": "BPM-084", "type": "half", "text": "ما يكون نواح"}
+{"key_id": "K0263", "entry_id": "BPM-085", "type": "exact", "text": "كذب الخوخ وصدق المشماش كذب الشيب وصدق التكماش"}
+{"key_id": "K0264", "entry_id": "BPM-085", "type": "partial", "text": "كذب الخوخ وصدق المشماش كذب"}
+{"key_id": "K0265", "entry_id": "BPM-085", "type": "half", "text": "كذب الخوخ وصدق المشماش"}
+{"key_id": "K0266", "entry_id": "BPM-085", "type": "half", "text": "كذب الشيب وصدق التكماش"}
+{"key_id": "K0267", "entry_id": "BPM-086", "type": "exact", "text": "الضحك حده الساعة والزرع حده القاعة"}
+{"key_id": "K0268", "entry_id": "BPM-086", "type": "partial", "text": "الضحك حده الساعة والزرع"}
+{"key_id": "K0269", "entry_id": "BPM-086", "type": "half", "text": "الضحك حده الساعة"}
+{"key_id": "K0270", "entry_id": "BPM-086", "type": "half", "text": "والزرع حده القاعة"}
+{"key_id": "K0271", "entry_id": "BPM-087", "type": "exact", "text": "اللي بغى وقره ينده بقره"}
+{"key_id": "K0272", "entry_id": "BPM-087", "type": "partial", "text": "اللي بغى وقره"}
+{"key_id": "K0273", "entry_id": "BPM-087", "type": "half", "text": "ينده بقره"}
+{"key_id": "K0274", "entry_id": "BPM-088", "type": "exact", "text": "لا تفرح للعام اللي قمقومه اخضر"}
+{"key_id": "K0275", "entry_id": "BPM-088", "type": "partial", "text": "لا تفرح للعام"}
+{"key_id": "K0276", "entry_id": "BPM-089", "type": "exact", "text": "لوما بوزداع كن را بنادم زاغ"}
+{"key_id": "K0277", "entry_id": "BPM-089", "type": "partial", "text": "لوما بوزداع"}
+{"key_id": "K0278", "entry_id": "BPM-089", "type": "half", "text": "كن را بنادم زاغ"}
+{"key_id": "K0279", "entry_id": "BPM-090", "type": "exact", "text": "لا تدوي حتى تخمم ولا تسرج حتى تلجم"}
+{"key_id": "K0280", "entry_id": "BPM-090", "type": "partial", "text": "لا تدوي حتى تخمم"}
+{"key_id": "K0281", "entry_id": "BPM-090", "type": "half", "text": "ولا تسرج حتى تلجم"}
+{"key_id": "K0282", "entry_id": "BPM-091", "type": "exact", "text": "اشر واركب واشر واحلب"}
+{"key_id": "K0283", "entry_id": "BPM-091", "type": "partial", "text": "اشر واركب"}
+{"key_id": "K0284", "entry_id": "BPM-091", "type": "half", "text": "واشر واحلب"}

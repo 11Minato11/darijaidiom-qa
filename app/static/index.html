@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DarijaIdiom-QA — proverbes marocains</title>
+<style>
+  :root {
+    --bg: #faf7f2; --card: #ffffff; --ink: #1f1b16; --muted: #6b6259; --line: #e7dfd3;
+    --accent: #0f6b5c; --accent-soft: #e3f1ee; --warn: #9a5b00; --warn-soft: #fbf0df;
+    --ar: "Noto Naskh Arabic", "Amiri", "Traditional Arabic", "Arabic Typesetting", "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+  header h1 { margin: 0; font-size: 28px; letter-spacing: -0.01em; }
+  header p { margin: 6px 0 0; color: var(--muted); }
+  .ask { margin-top: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  textarea { width: 100%; min-height: 76px; resize: vertical; border: 1px solid var(--line); border-radius: 10px;
+             padding: 12px 14px; font: 22px/1.6 var(--ar); direction: rtl; color: var(--ink); background: #fffdfa; }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .row { display: flex; gap: 12px; align-items: center; justify-content: space-between; margin-top: 10px; flex-wrap: wrap; }
+  .hint { color: var(--muted); font-size: 13px; }
+  button.primary { background: var(--accent); color: #fff; border: 0; border-radius: 10px; padding: 10px 22px;
+                   font-size: 16px; font-weight: 600; cursor: pointer; }
+  button.primary:disabled { opacity: .55; cursor: wait; }
+  .choose { margin: 0 0 12px; }
+  .choose h2 { margin: 0 0 8px; font-size: 16px; }
+  .seg { display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 8px; }
+  .seg button { border: 1px solid var(--line); background: #fffdfa; border-radius: 10px; padding: 10px 12px;
+                cursor: pointer; text-align: left; color: var(--ink); font-size: 15px; }
+  .seg button b { display: block; font-size: 16px; }
+  .seg button span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .seg button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+  .seg button.auto b { font-size: 14px; }
+  @media (max-width: 600px) { .seg { grid-template-columns: 1fr 1fr; } }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; direction: rtl; }
+  .chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 4px 12px; cursor: pointer;
+          font: 16px/1.5 var(--ar); color: var(--ink); }
+  .chip:hover { border-color: var(--accent); }
+  .chip small { font: 11px system-ui, sans-serif; color: var(--muted); margin-right: 6px; direction: ltr; }
+  #status { margin-top: 18px; color: var(--muted); min-height: 24px; }
+  .card { margin-top: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .proverb { display: grid; grid-template-columns: 180px 1fr; gap: 20px; align-items: center; }
+  .proverb img { width: 180px; height: auto; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+  .ar { font: 30px/1.6 var(--ar); direction: rtl; text-align: right; margin: 0; }
+  .tr { color: var(--muted); font-style: italic; margin: 6px 0 0; }
+  .answer { margin: 18px 0 0; font-size: 17px; }
+  .source { margin-top: 12px; font-size: 14px; color: var(--muted); }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .badge { font-size: 12.5px; border-radius: 999px; padding: 3px 10px; background: #f3efe8; color: var(--muted); }
+  .badge.ok { background: var(--accent-soft); color: var(--accent); }
+  .badge.warn { background: var(--warn-soft); color: var(--warn); }
+  details { margin-top: 12px; font-size: 14px; color: var(--muted); }
+  details pre { white-space: pre-wrap; background: #f7f3ec; border-radius: 8px; padding: 10px; color: var(--ink); }
+  .notfound h2 { margin: 0 0 6px; font-size: 19px; }
+  .sugg { display: grid; gap: 10px; margin-top: 14px; }
+  .sugg button { display: flex; justify-content: space-between; align-items: center; gap: 12px; text-align: left;
+                 border: 1px solid var(--line); background: #fffdfa; border-radius: 10px; padding: 10px 14px; cursor: pointer; }
+  .sugg button:hover { border-color: var(--accent); }
+  .sugg .ar { font-size: 22px; }
+  .browse { margin-top: 28px; }
+  .browse summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; margin-top: 12px; }
+  .grid button { text-align: right; direction: rtl; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+                 padding: 10px 12px; cursor: pointer; font: 18px/1.5 var(--ar); color: var(--ink); }
+  .grid button span { display: block; direction: ltr; text-align: left; font: 12.5px/1.4 system-ui, sans-serif; color: var(--muted); margin-top: 4px; }
+  .grid button:hover { border-color: var(--accent); }
+  footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 600px) { .proverb { grid-template-columns: 1fr; } .proverb img { width: 140px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>DarijaIdiom-QA</h1>
+    <p>Posez une question en darija sur un proverbe marocain. Le système retrouve le proverbe dans le livre
+      « Un bouquet de proverbes marocains » et l'explique en français, avec la page.</p>
+  </header>
+
+  <section class="ask">
+    <div class="choose">
+      <h2>Que voulez-vous savoir ?</h2>
+      <div class="seg" id="seg" role="group" aria-label="Type de demande">
+        <button data-intent="meaning" aria-pressed="true"><b>Le sens</b><span>Que veut dire ce proverbe ?</span></button>
+        <button data-intent="usage" aria-pressed="false"><b>L'usage</b><span>Quand l'emploie-t-on ?</span></button>
+        <button data-intent="origin" aria-pressed="false"><b>L'origine</b><span>D'où vient-il ?</span></button>
+        <button data-intent="" class="auto" aria-pressed="false"><b>Automatique</b><span>Déduit de ma question</span></button>
+      </div>
+    </div>
+    <textarea id="q" lang="ar" dir="rtl" placeholder="اكتب المثل أو سؤالك، مثلا: ادهن السير يسير"></textarea>
+    <div class="row">
+      <span class="hint">Entrée pour envoyer · Maj + Entrée pour aller à la ligne</span>
+      <button class="primary" id="go">Demander</button>
+    </div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <div id="status" aria-live="polite"></div>
+  <div id="result"></div>
+
+  <details class="browse" id="browse">
+    <summary>Parcourir les 91 proverbes du livre</summary>
+    <div class="grid" id="grid"></div>
+  </details>
+
+  <footer>
+    Retriever : 0,4 × TF-IDF caractères + 0,6 × DarijaBERT fine-tuné (97,3 % de précision équilibrée sur le test).
+    Générateur : Qwen2.5-0.5B-Instruct avec prompt, sans fine-tuning, et garde-fou (90 % de réponses correctes à
+    l'évaluation manuelle). Le proverbe en arabe et la page sont copiés du livre par le code.
+  </footer>
+</main>
+
+<script>
+// [étiquette, question, demande choisie ("" = automatique)]
+const EXAMPLES = [
+  ["sens", "ادهن السير يسير", "meaning"],
+  ["usage", "مخاصمة الفلايكية من الصباح للعشية", "usage"],
+  ["origine", "اللي احب الصح يقصد القرويين", "origin"],
+  ["équivalent (auto)", "واش كاين شي مثل بالفرنسية بحال ادهن السير يسير؟", ""],
+  ["mots-clés", "شي مثل فيه اشري واركب واحلب", "meaning"],
+  ["hors livre", "شحال الساعة دابا؟", "meaning"],
+];
+let intent = "meaning";
+function setIntent(value) {
+  intent = value;
+  for (const b of document.querySelectorAll("#seg button")) b.setAttribute("aria-pressed", String(b.dataset.intent === value));
+}
+for (const b of document.querySelectorAll("#seg button")) b.onclick = () => { setIntent(b.dataset.intent); $("q").focus(); };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const pct = (x) => (x == null ? "" : x.toFixed(2));
+
+for (const [label, q, it] of EXAMPLES) {
+  const b = document.createElement("button");
+  b.className = "chip";
+  b.innerHTML = `${esc(q)}<small>${esc(label)}</small>`;
+  b.onclick = () => { $("q").value = q; setIntent(it); ask(); };
+  $("chips").append(b);
+}
+
+$("q").addEventListener("keydown", (ev) => {
+  if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); ask(); }
+});
+$("go").onclick = () => ask();
+
+let busy = false;
+async function ask(entryId = null) {
+  const question = $("q").value.trim();
+  if (busy || question.length < 2) return;
+  busy = true; $("go").disabled = true;
+  $("status").textContent = entryId ? "Rédaction de l'explication…" : "Recherche du proverbe dans le livre…";
+  $("result").innerHTML = "";
+  const slow = setTimeout(() => { $("status").textContent = "Rédaction de l'explication…"; }, 400);
+  try {
+    const r = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" },
+                                       body: JSON.stringify({ question, entry_id: entryId, intent: intent || null }) });
+    if (!r.ok) throw new Error((await r.json()).detail || r.statusText);
+    const data = await r.json();
+    $("status").textContent = `Réponse en ${data.secs.toFixed(1)} s`;
+    $("result").innerHTML = data.status === "found" ? found(data) : notFound(data);
+    for (const b of document.querySelectorAll("[data-entry]")) b.onclick = () => ask(b.dataset.entry);
+  } catch (err) {
+    $("status").textContent = "Erreur : " + err.message;
+  } finally {
+    clearTimeout(slow); busy = false; $("go").disabled = false;
+  }
+}
+
+function found(d) {
+  const p = d.proverb;
+  const modeCls = d.mode === "slm" ? "ok" : "warn";
+  const score = d.chosen_by_user ? "proverbe choisi par vous" : `similarité ${pct(p.score)} (seuil ${pct(d.threshold)})`;
+  const raw = d.mode === "fallback"
+    ? `<details><summary>Voir la réponse écartée par le garde-fou (raison : ${esc(d.fallback_reason)})</summary><pre>${esc(d.model_output)}</pre></details>`
+    : "";
+  return `<article class="card">
+    <div class="proverb">
+      <img src="${esc(p.image)}" alt="Calligraphie du proverbe ${esc(p.entry_id)}" onerror="this.remove()">
+      <div><p class="ar">« ${esc(p.proverb_ar)} »</p><p class="tr">${esc(p.translation_fr)}</p></div>
+    </div>
+    <p class="answer">${esc(d.answer_fr)}</p>
+    <div class="source">Source : ${esc(d.source)}. Section « ${esc(p.section)} ».</div>
+    <div class="meta">
+      <span class="badge">${d.intent_chosen ? "Demande choisie" : "Demande détectée dans la question"} : ${esc(d.intent_fr)}</span>
+      <span class="badge ${modeCls}">Réponse ${esc(d.mode_fr)}</span>
+      <span class="badge">${esc(score)}</span>
+    </div>
+    ${raw}
+  </article>`;
+}
+
+function notFound(d) {
+  const sugg = d.suggestions.length
+    ? `<p>Vous pensiez peut-être à l'un de ces proverbes ?</p><div class="sugg">${d.suggestions.map((s) => `
+        <button data-entry="${esc(s.entry_id)}">
+          <span>${esc(s.translation_fr)}<br><small class="hint">p. ${esc(s.page)} · similarité ${pct(s.score)}</small></span>
+          <span class="ar">${esc(s.proverb_ar)}</span>
+        </button>`).join("")}</div>`
+    : "<p>Essayez de citer le proverbe, même approximativement, ou parcourez la liste ci-dessous.</p>";
+  return `<article class="card notfound">
+    <h2>Je n'ai pas trouvé ce proverbe dans le livre</h2>
+    <p class="hint">Meilleure similarité ${pct(d.best_score)}, sous le seuil ${pct(d.threshold)} : plutôt que de risquer
+      un mauvais proverbe, le système préfère ne pas répondre.</p>
+    ${sugg}
+  </article>`;
+}
+
+$("browse").addEventListener("toggle", async () => {
+  if (!$("browse").open || $("grid").childElementCount) return;
+  const items = await (await fetch("/api/proverbes")).json();
+  for (const p of items) {
+    const b = document.createElement("button");
+    b.innerHTML = `${esc(p.proverb_ar)}<span>${esc(p.translation_fr)} — p. ${esc(p.page)}</span>`;
+    b.onclick = () => {
+      $("q").value = p.proverb_ar;
+      if (!intent) setIntent("meaning");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      ask(p.entry_id);
+    };
+    $("grid").append(b);
+  }
+});
+</script>
+</body>
+</html>

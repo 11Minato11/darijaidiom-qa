@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Modèles (trop lourds : à recréer avec src/s5_finetune.py)
+models/
+
+# Contenu protégé par le droit d'auteur (le livre)
+data/source/
+*.pdf
+*.zip
+app/static/calligraphy/
+
+# Textes bruts du web (seuls les fichiers dérivés data/web/real_*.jsonl sont publiés)
+data/web/raw/
+
+# Fichiers Excel temporaires et système
+~$*
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Réglages locaux de Claude Code
+.claude/settings.local.json
